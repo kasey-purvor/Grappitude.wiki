@@ -9,4 +9,4 @@
 
 ### What's gone well
 
--From experience in previous group projects, we all agreed that learning an entirely new framework as a group is very hard. We decided the best approach would be to spend the majority of this first sprint doing self-led learning and not rushing into building app  This has put us in a good position for our second sprint where we will be implementing what we've learnt to get our app up and running
+-From experience in previous group projects, we all agreed that learning an entirely new framework as a group is very hard. We decided the best approach would be to spend the majority of this first sprint doing self-led learning. This has put us in a good position for our second sprint where we will be implementing what we've learnt to get our app up and running
